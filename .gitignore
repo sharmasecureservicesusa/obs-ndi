@@ -1,8 +1,53 @@
-/build/
-/build32/
-/build64/
-/release/
-/installer/Output/
+# Exclude everything
+/*
+
+# Except for default project files
+!/.github
+!/build-aux
+!/cmake
+!/data
+!/assets
+!/src
+!/docs
+!.clang-format
+!.gersemirc
+!.gitignore
+!AGENTS.md
+!buildspec.json
+!CMakeLists.txt
+!CMakePresets.json
+!LICENSE
+!README.md
+!AI_DISCLOSURE.md
+!CONTRIBUTING.md
+
+# Exclude lock files
+*.lock.json
+
+# Exclude macOS legacy resource forks
 .DS_Store
-.idea
-.vscode
+.ccache.conf
+.Brewfile.lock.json
+.CMakeBuildNumber
+*.code-workspace
+.deps/
+build_macos/
+build_x64/
+certs/
+release/
+scratch/
+.vscode/settings.json
+.vscode/
+
+# Exclude CMake build number cache
+/cmake/.CMakeBuildNumber
+
+# Except specific project files (DistroAV)
+!/CI
+!/lib
+!/tools
+
+# Except for the integration test suite
+!/tests
+!/scripts
+__pycache__/
